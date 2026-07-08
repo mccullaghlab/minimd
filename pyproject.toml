@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minimd"
+version = "0.1.0"
+description = "A tiny modular molecular dynamics engine for teaching ideal gas and Lennard-Jones NVT simulations."
+requires-python = ">=3.10"
+dependencies = ["numpy", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["minimd*"]
